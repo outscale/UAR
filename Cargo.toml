@@ -13,7 +13,7 @@ publish = false #We don't publish in public crates.io
 [dependencies]
 clap = { version = "4.6.7", features = ["derive", "env"] }
 csv = "1.4.0"
-itertools = "0.15.0"
+itertools = "0.16.0"
 outscale_api = "1.22.0"
 phf = { version = "0.14.0", features = ["macros"] }
 regex = "1.13.1"
